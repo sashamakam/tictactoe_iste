@@ -13,6 +13,10 @@ npm run dev
 
 Open the local URL printed by Vite. Enter a display name, then play as X against the computer. The bot chooses an available square at random. The browser keeps the display name and match statistics in local storage.
 
+## Game rules and checks
+
+A round ends on three matching marks in a row, column or diagonal. An occupied square is never a legal bot move. Run `npm test` to check the eight winning lines, blocked moves and a full board. Run `npm run build` for the static site.
+
 ## Project layout
 
 - [src/pages](src/pages) contains the home, game, and results screens.
